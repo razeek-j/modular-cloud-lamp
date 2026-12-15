@@ -1,0 +1,180 @@
+<title>BOREALIS Ceiling Light</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,600&family=Instrument+Sans:wght@400;600&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Layout: one dark night-sky column; renders lead, the engineering follows quietly below. */
+:root{
+  --sky:#0c111c; --sky2:#131a29; --line:#26304a; --ink:#e6e9f0; --mute:#9aa3b8;
+  --hem:#8fe6b2; --crown:#b79cff; --warm:#f4c58c;
+  --display:"Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --body:"Instrument Sans", "Helvetica Neue", system-ui, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+  color-scheme:dark;
+}
+body{background:var(--sky);color:var(--ink);font:16px/1.6 var(--body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto;padding-block:40px 80px;display:grid;gap:56px}
+h1{font:300 clamp(48px,9vw,112px)/0.95 var(--display);letter-spacing:-0.02em;margin:0;text-wrap:balance}
+h1 b{font-weight:600;background:linear-gradient(0deg,var(--hem),var(--crown));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font:600 26px/1.2 var(--display);margin:0 0 14px;text-wrap:balance}
+p{margin:0;max-width:65ch} .mute{color:var(--mute)}
+.eyebrow{font:400 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.hero{display:grid;gap:18px}
+.stage{position:relative;border-radius:6px;overflow:hidden;background:#000;aspect-ratio:5/3;max-width:100%}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .9s ease}
+.stage img.off{opacity:0}
+.toggle{display:flex;gap:8px;flex-wrap:wrap}
+.toggle button{font:600 14px var(--body);color:var(--ink);background:var(--sky2);border:1px solid var(--line);padding:8px 16px;border-radius:999px;cursor:pointer}
+.toggle button[aria-pressed="true"]{border-color:var(--ink)}
+.toggle button:focus-visible{outline:2px solid var(--crown);outline-offset:2px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.ideas div{display:grid;gap:8px;min-width:0}
+.ideas h3{font:600 18px/1.3 var(--display);margin:0}
+.views{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+figure{margin:0;display:grid;gap:8px;min-width:0}
+figure img{border-radius:4px;width:100%;display:block}
+figcaption{font:400 13px/1.4 var(--mono);color:var(--mute)}
+.section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:start}
+@media (max-width:760px){.section{grid-template-columns:1fr}}
+svg text{font-family:var(--mono);font-size:11px;fill:var(--mute)}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+td,th{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font:400 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+code{font:13px var(--mono);color:var(--warm)}
+ol{margin:0;padding-left:20px;display:grid;gap:8px;max-width:65ch}
+@media (prefers-reduced-motion:reduce){.stage img{transition:none}}
+</style>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Ceiling light · 3D printed · Snapmaker U1</span>
+    <h1>BOREALIS — <b>one aurora</b> on the ceiling</h1>
+    <p class="mute">One continuous hollow PETG ribbon, 5.2 m long, folds across 1.53 × 0.80 m of ceiling: a curl, an S-fold, a long return and a deep pleat. A real auroral arc is a single folding curtain too. One neon strip lights the whole ribbon from its hem, it glows brightest along its lower border and fades as it rises, and it runs off a single ceiling cable with nothing added.</p>
+    <div class="stage" id="stage">
+      <img src="img/hero_aurora.jpg" alt="Three-quarter view from below: one folded glowing ribbon, green at the hem fading to violet near the ceiling" data-mode="aurora">
+      <img src="img/hero.jpg" alt="Same view in warm white" data-mode="warm" class="off">
+    </div>
+    <div class="toggle" role="group" aria-label="Light mode">
+      <button id="m-aurora" aria-pressed="true" data-mode="aurora"><span class="dot" style="background:linear-gradient(var(--crown),var(--hem))"></span>Aurora mode (RGB)</button>
+      <button id="m-warm" aria-pressed="false" data-mode="warm"><span class="dot" style="background:var(--warm)"></span>Warm white 2700 K</button>
+    </div>
+  </header>
+
+  <section class="ideas">
+    <div><h3>Light where a real aurora has it</h3><p class="mute">A side-bend neon in each closed hem shines up into an 8 mm cavity. A second neon at the ceiling shines down. The lower border is brightest, and the glow mixes as it climbs.</p></div>
+    <div><h3>Rays are carved into the skin</h3><p class="mute">The skins are 2.2 mm thick. Vertical grooves thin them to 0.8 mm, so backlight shows them as streaks that bunch and fade, like a lithophane. With the lamp off they disappear.</p></div>
+    <div><h3>Green below, violet above</h3><p class="mute">With RGB neon, the hem runs oxygen-green and the crown nitrogen-violet, the same layering as the real sky. In warm white it is a calm sculptural light.</p></div>
+    <div><h3>One ribbon, one strip, one cable</h3><p class="mute">The ribbon screws up into one slim rail painted the ceiling colour, and the driver hides inside that rail. Seen from a low room, there are only folds and light.</p></div>
+  </section>
+
+  <section>
+    <h2>Every view, physically lit</h2>
+    <p class="mute" style="margin-bottom:20px">These are Cycles renders. The only lamps are the neon strips in the model. The PETG absorbs light according to its thickness, so the bright rays come from thinner material, not from painting.</p>
+    <div class="views">
+      <figure><img src="img/below.jpg" alt="Orthographic view from directly below" loading="lazy"><figcaption>From below — one ribbon, no centre</figcaption></figure>
+      <figure><img src="img/below_aurora.jpg" alt="From below in aurora mode" loading="lazy"><figcaption>From below — aurora mode</figcaption></figure>
+      <figure><img src="img/side_low_045.jpg" alt="Low side view" loading="lazy"><figcaption>Low room · eye 0.45 m below ceiling · 2.6 m away</figcaption></figure>
+      <figure><img src="img/side_low_045_aurora.jpg" alt="Low side view in aurora mode" loading="lazy"><figcaption>Same view — aurora mode</figcaption></figure>
+      <figure><img src="img/side_low_035_end.jpg" alt="Low end view" loading="lazy"><figcaption>End view · eye 0.35 m below ceiling</figcaption></figure>
+      <figure><img src="img/side_low_060.jpg" alt="Low side view from the other corner" loading="lazy"><figcaption>Other corner · eye 0.60 m below ceiling</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div>
+      <h2>Inside the ribbon</h2>
+      <p class="mute">The section is a closed U, 12.4 mm wide. Panels are printed with the flange flat on the bed and the hem up, so the hem is just an 8 mm bridge and no supports are needed. Seams use a 14 mm half-lap that keeps the wall thickness constant, and each seam sits midway between two rays.</p>
+    </div>
+    <svg viewBox="0 0 360 300" role="img" aria-label="Cross-section of one curtain">
+      <rect x="0" y="0" width="360" height="22" fill="#2a3246"/>
+      <text x="8" y="15">ceiling · 18 + 9 mm plywood rail</text>
+      <rect x="110" y="22" width="140" height="8" fill="#d9dde6"/>
+      <rect x="160" y="22" width="11" height="250" fill="#d9dde6"/>
+      <rect x="189" y="22" width="11" height="250" fill="#d9dde6"/>
+      <rect x="160" y="262" width="40" height="10" fill="#d9dde6"/>
+      <rect x="171" y="30" width="18" height="34" rx="3" fill="#b79cff"/>
+      <rect x="171" y="226" width="18" height="34" rx="3" fill="#8fe6b2"/>
+      <path d="M180 220 v-60" stroke="#8fe6b2" stroke-width="2" marker-end="url(#a)"/>
+      <path d="M180 70 v50" stroke="#b79cff" stroke-width="2" marker-end="url(#b)"/>
+      <defs>
+        <marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8fe6b2"/></marker>
+        <marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b79cff"/></marker>
+      </defs>
+      <path d="M158 140 h-6" stroke="#9aa3b8"/><text x="12" y="144">2.2 mm skin, rays 0.8</text>
+      <text x="258" y="50">crown neon ↓</text>
+      <text x="258" y="246">hem neon ↑</text>
+      <text x="258" y="150">8 mm cavity</text>
+      <text x="12" y="40">30 mm screw flange</text>
+      <text x="96" y="292">depth 40 – 172 mm</text>
+    </svg>
+  </section>
+
+  <section>
+    <h2>One cable in, nothing added</h2>
+    <p class="mute" style="margin-bottom:16px">Your ceiling has one cable and no void. Because BOREALIS is now a single ribbon on a single rail, the power lives <b>inside the rail</b>. The rail is two glued plywood layers, 18 mm and 9 mm, and it is 27 mm thick everywhere. Where the ribbon runs straight through the middle, a 400 × 34 mm pocket through the top layer holds a slim 24 V driver. The ceiling cable drops straight into that pocket. From there, 24 V runs in a groove on the rail's ceiling side to the end of the ribbon, and goes down one hole to the one hem neon and the one crown neon.</p>
+    <svg viewBox="0 0 720 210" role="img" aria-label="Section along the rail: ceiling cable drops into the driver pocket in the top layer, 24 V runs in a groove to the ribbon end and down into the hem and crown neon" style="width:100%;height:auto">
+      <rect x="0" y="0" width="720" height="26" fill="#2a3246"/>
+      <text x="10" y="17">ceiling</text>
+      <path d="M200 0 v40" stroke="#e8c07a" stroke-width="3"/>
+      <text x="210" y="48">ceiling cable drops in</text>
+      <rect x="20" y="26" width="680" height="30" fill="#d9dde6" opacity=".22"/>
+      <rect x="20" y="56" width="680" height="15" fill="#d9dde6" opacity=".35"/>
+      <text x="26" y="45">rail · 18 mm top layer</text>
+      <text x="26" y="67">9 mm bottom layer</text>
+      <rect x="120" y="29" width="200" height="25" rx="3" fill="#3b4660" stroke="#e8c07a"/>
+      <text x="150" y="46" style="fill:#e8c07a">slim 24 V driver</text>
+      <path d="M320 31 H660 V90" stroke="#e67e22" stroke-width="3" fill="none"/>
+      <text x="420" y="22" style="fill:#e67e22">24 V in a groove on the ceiling side</text>
+      <rect x="20" y="71" width="680" height="6" fill="#b79cff" opacity=".8"/>
+      <text x="26" y="94">crown neon, one run ↓</text>
+      <path d="M40 77 V180 H680 V77" stroke="#d9dde6" stroke-width="2" fill="none"/>
+      <rect x="40" y="172" width="640" height="6" fill="#8fe6b2"/>
+      <text x="26" y="200">hem neon, one run ↑ · ribbon 40–172 mm deep</text>
+      <text x="560" y="120">feed hole at</text><text x="560" y="134">the ribbon end</text>
+    </svg>
+    <div class="tbl" style="margin-top:16px"><table>
+      <tr><th>Part</th><th>Spec</th></tr>
+      <tr><td>Placement</td><td>The ceiling cable must come down <b>inside the pocket</b>. That puts it about 21 cm from the lamp's visual centre. Hold the 1:1 top template up with the pocket over the cable, and turn it to taste before drilling.</td></tr>
+      <tr><td>Driver</td><td>One slim class II 24 V 60 W driver, at most 320 × 30 × 18 mm, rated for independent use and for mounting on wood or furniture. Only the driver touches mains; <b>an electrician identifies the live core and connects it</b>. The earth and spare cores are capped, never cut short.</td></tr>
+      <tr><td>Neon</td><td>6 × 12 side-bend 24 V neon (bend radius ≤ 70 mm), ≤ 4.8 W/m: one 5.20 m run in the hem and one 5.20 m run in the crown, both fed at the ribbon's end.</td></tr>
+      <tr><td>Screws</td><td>The 3.5 × 10 mm flange screws bite only into the 9 mm layer, so they never reach the driver or the groove.</td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Print plan</h2>
+    <div class="tbl"><table>
+      <tr><th>Item</th><th>Detail</th></tr>
+      <tr><td>Panels</td><td>17: R01–R17, in order along the ribbon. All are watertight and fit within 246 × 246 × 173 mm.</td></tr>
+      <tr><td>Test first</td><td><code>T1_coupon.stl</code>: 150 mm at the ribbon's deepest point. Use it to check ray contrast, neon glow and skin temperature (keep it under 50 °C).</td></tr>
+      <tr><td>Orientation</td><td>Flange on the bed, hem up. No supports and no brim.</td></tr>
+      <tr><td>Settings</td><td>Milky PETG · 0.4 nozzle · 0.2 mm layers · 4 walls · 100 % infill</td></tr>
+      <tr><td>Material / time</td><td>≈ 3.6 kg · ≈ 88 h. Both are estimates from volume; the parts have not been sliced.</td></tr>
+      <tr><td>Bought parts</td><td>2 × 5.2 m side-bend neon · rail from 18 mm and 9 mm plywood, each layer about 1.53 × 0.80 m (1:1 SVG templates) · slim class II 24 V 60 W driver · about 2.5 m of 2-core 0.75 mm² flat cable · 88 white 3.5 × 10 flange screws · 25 countersunk 5 × 60 ceiling screws with plugs</td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Build order</h2>
+    <ol>
+      <li>Print T1 and run it at full power for one hour with both neons inside.</li>
+      <li>Print R01 + R02 and dry-fit the half-lap seam.</li>
+      <li>Print the remaining 15 panels. Cut both rail layers, rout the two grooves, cut the pocket through the 18 mm layer, then glue the layers together.</li>
+      <li>Glue in the crown neon and lay the 24 V cable in the top groove. Hold the rail up with the cable in the pocket. The electrician connects the driver, then the rail is screwed up. Work along the ribbon from R01: lay the hem neon in, push the panel up, screw it. Each panel's socket closes over the previous panel's tongue.</li>
+    </ol>
+  </section>
+
+  <p class="mute">Not yet proven: real ray contrast and cavity heat (T1 checks both), the neon bend radius in the S-fold (76 mm), how evenly a 5.2 m neon lights from one feed, and how faint the seam lines are when lit. Changing the driver means taking the rail down.</p>
+</div>
+
+<script>
+const imgs=[...document.querySelectorAll('#stage img')];
+document.querySelectorAll('.toggle button').forEach(b=>b.addEventListener('click',()=>{
+  const m=b.dataset.mode;
+  imgs.forEach(i=>i.classList.toggle('off',i.dataset.mode!==m));
+  document.querySelectorAll('.toggle button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+}));
+</script>

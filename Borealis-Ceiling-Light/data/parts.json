@@ -1,0 +1,370 @@
+{
+ "summary": {
+  "panels": 17,
+  "all_ok": true,
+  "total_volume_cm3": 2847,
+  "total_mass_kg": 3.62,
+  "total_hours_est": 88,
+  "screws": 88,
+  "neon": {
+   "R": {
+    "hem_mm": 5197,
+    "crown_mm": 5197,
+    "min_radius_mm": 76
+   }
+  },
+  "coupon": {
+   "name": "T1_coupon",
+   "size_mm": [
+    116.6,
+    115.6,
+    172.2
+   ],
+   "volume_cm3": 136.1,
+   "hours_est": 4.2
+  },
+  "rail": {
+   "layers_mm": [
+    18.0,
+    9.0
+   ],
+   "width_mm": 56.0,
+   "size_mm": [
+    1528,
+    802
+   ],
+   "fits_2440x1220_sheet": true,
+   "area_m2": 0.297,
+   "mass_kg_est": 4.81,
+   "ceiling_fixings": 25,
+   "pocket": {
+    "size_mm": [
+     400.0,
+     34.0,
+     18.0
+    ],
+    "s_mm": [
+     2700,
+     3100
+    ],
+    "from_visual_centre_mm": [
+     172,
+     -120
+    ],
+    "rule": "the ceiling cable must come down inside the pocket"
+   },
+   "feed": {
+    "end": "end",
+    "groove_mm": 2115
+   }
+  }
+ },
+ "parts": [
+  {
+   "name": "R01",
+   "band": "R",
+   "s0": 0.0,
+   "s1": 324.3,
+   "socket_start": false,
+   "tongue_end": true,
+   "size_mm": [
+    223.2,
+    225.0,
+    74.9
+   ],
+   "volume_cm3": 97.6,
+   "mass_g": 124,
+   "hours_est": 3.0,
+   "screws": 5,
+   "ok": true
+  },
+  {
+   "name": "R02",
+   "band": "R",
+   "s0": 310.3,
+   "s1": 644.3,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    245.7,
+    243.8,
+    102.6
+   ],
+   "volume_cm3": 135.8,
+   "mass_g": 172,
+   "hours_est": 4.2,
+   "screws": 6,
+   "ok": true
+  },
+  {
+   "name": "R03",
+   "band": "R",
+   "s0": 630.3,
+   "s1": 956.5,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    243.4,
+    240.3,
+    134.1
+   ],
+   "volume_cm3": 169.2,
+   "mass_g": 215,
+   "hours_est": 5.2,
+   "screws": 5,
+   "ok": true
+  },
+  {
+   "name": "R04",
+   "band": "R",
+   "s0": 942.5,
+   "s1": 1267.2,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    187.8,
+    188.9,
+    167.9
+   ],
+   "volume_cm3": 217.4,
+   "mass_g": 276,
+   "hours_est": 6.7,
+   "screws": 5,
+   "ok": true
+  },
+  {
+   "name": "R05",
+   "band": "R",
+   "s0": 1253.2,
+   "s1": 1576.1,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    183.7,
+    183.3,
+    168.3
+   ],
+   "volume_cm3": 221.5,
+   "mass_g": 281,
+   "hours_est": 6.8,
+   "screws": 5,
+   "ok": true
+  },
+  {
+   "name": "R06",
+   "band": "R",
+   "s0": 1562.1,
+   "s1": 1896.1,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    242.7,
+    245.7,
+    149.3
+   ],
+   "volume_cm3": 198.2,
+   "mass_g": 252,
+   "hours_est": 6.1,
+   "screws": 6,
+   "ok": true
+  },
+  {
+   "name": "R07",
+   "band": "R",
+   "s0": 1882.1,
+   "s1": 2206.4,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    237.5,
+    240.9,
+    125.6
+   ],
+   "volume_cm3": 165.5,
+   "mass_g": 210,
+   "hours_est": 5.1,
+   "screws": 5,
+   "ok": true
+  },
+  {
+   "name": "R08",
+   "band": "R",
+   "s0": 2192.4,
+   "s1": 2526.4,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    203.0,
+    201.8,
+    150.0
+   ],
+   "volume_cm3": 205.8,
+   "mass_g": 261,
+   "hours_est": 6.4,
+   "screws": 6,
+   "ok": true
+  },
+  {
+   "name": "R09",
+   "band": "R",
+   "s0": 2512.4,
+   "s1": 2835.4,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    243.1,
+    240.5,
+    128.3
+   ],
+   "volume_cm3": 157.0,
+   "mass_g": 199,
+   "hours_est": 4.8,
+   "screws": 5,
+   "ok": true
+  },
+  {
+   "name": "R10",
+   "band": "R",
+   "s0": 2821.4,
+   "s1": 3142.8,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    240.3,
+    236.9,
+    119.6
+   ],
+   "volume_cm3": 156.6,
+   "mass_g": 199,
+   "hours_est": 4.8,
+   "screws": 5,
+   "ok": true
+  },
+  {
+   "name": "R11",
+   "band": "R",
+   "s0": 3128.8,
+   "s1": 3449.2,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    235.0,
+    231.4,
+    163.5
+   ],
+   "volume_cm3": 192.9,
+   "mass_g": 245,
+   "hours_est": 6.0,
+   "screws": 5,
+   "ok": true
+  },
+  {
+   "name": "R12",
+   "band": "R",
+   "s0": 3435.2,
+   "s1": 3755.6,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    200.7,
+    201.8,
+    172.2
+   ],
+   "volume_cm3": 233.9,
+   "mass_g": 297,
+   "hours_est": 7.2,
+   "screws": 5,
+   "ok": true
+  },
+  {
+   "name": "R13",
+   "band": "R",
+   "s0": 3741.6,
+   "s1": 4075.6,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    236.2,
+    235.0,
+    160.7
+   ],
+   "volume_cm3": 209.9,
+   "mass_g": 267,
+   "hours_est": 6.5,
+   "screws": 6,
+   "ok": true
+  },
+  {
+   "name": "R14",
+   "band": "R",
+   "s0": 4061.6,
+   "s1": 4379.6,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    237.5,
+    234.6,
+    127.5
+   ],
+   "volume_cm3": 161.7,
+   "mass_g": 205,
+   "hours_est": 5.0,
+   "screws": 5,
+   "ok": true
+  },
+  {
+   "name": "R15",
+   "band": "R",
+   "s0": 4365.6,
+   "s1": 4693.0,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    240.4,
+    238.9,
+    103.7
+   ],
+   "volume_cm3": 136.1,
+   "mass_g": 173,
+   "hours_est": 4.2,
+   "screws": 5,
+   "ok": true
+  },
+  {
+   "name": "R16",
+   "band": "R",
+   "s0": 4679.0,
+   "s1": 5004.8,
+   "socket_start": true,
+   "tongue_end": true,
+   "size_mm": [
+    239.9,
+    237.3,
+    86.1
+   ],
+   "volume_cm3": 121.8,
+   "mass_g": 155,
+   "hours_est": 3.8,
+   "screws": 5,
+   "ok": true
+  },
+  {
+   "name": "R17",
+   "band": "R",
+   "s0": 4990.8,
+   "s1": 5224.9,
+   "socket_start": true,
+   "tongue_end": false,
+   "size_mm": [
+    174.9,
+    176.2,
+    67.9
+   ],
+   "volume_cm3": 65.8,
+   "mass_g": 84,
+   "hours_est": 2.0,
+   "screws": 4,
+   "ok": true
+  }
+ ]
+}

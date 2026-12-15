@@ -1,0 +1,79 @@
+R01: OK  size [223.2 225.   74.9] vol 98 cm3 watertight=True screws=5
+R02: OK  size [245.7 243.8 102.6] vol 136 cm3 watertight=True screws=6
+R03: OK  size [243.4 240.3 134.1] vol 169 cm3 watertight=True screws=5
+R04: OK  size [187.8 188.9 167.9] vol 217 cm3 watertight=True screws=5
+R05: OK  size [183.7 183.3 168.3] vol 222 cm3 watertight=True screws=5
+R06: OK  size [242.7 245.7 149.3] vol 198 cm3 watertight=True screws=6
+R07: OK  size [237.5 240.9 125.6] vol 166 cm3 watertight=True screws=5
+R08: OK  size [203.  201.8 150. ] vol 206 cm3 watertight=True screws=6
+R09: OK  size [243.1 240.5 128.3] vol 157 cm3 watertight=True screws=5
+R10: OK  size [240.3 236.9 119.6] vol 157 cm3 watertight=True screws=5
+R11: OK  size [235.  231.4 163.5] vol 193 cm3 watertight=True screws=5
+R12: OK  size [200.7 201.8 172.2] vol 234 cm3 watertight=True screws=5
+R13: OK  size [236.2 235.  160.7] vol 210 cm3 watertight=True screws=6
+R14: OK  size [237.5 234.6 127.5] vol 162 cm3 watertight=True screws=5
+R15: OK  size [240.4 238.9 103.7] vol 136 cm3 watertight=True screws=5
+R16: OK  size [239.9 237.3  86.1] vol 122 cm3 watertight=True screws=5
+R17: OK  size [174.9 176.2  67.9] vol 66 cm3 watertight=True screws=4
+T1_coupon: OK  size [116.6 115.6 172.2] vol 136 cm3
+
+{
+ "panels": 17,
+ "all_ok": true,
+ "total_volume_cm3": 2847,
+ "total_mass_kg": 3.62,
+ "total_hours_est": 88,
+ "screws": 88,
+ "neon": {
+  "R": {
+   "hem_mm": 5197,
+   "crown_mm": 5197,
+   "min_radius_mm": 76
+  }
+ },
+ "coupon": {
+  "name": "T1_coupon",
+  "size_mm": [
+   116.6,
+   115.6,
+   172.2
+  ],
+  "volume_cm3": 136.1,
+  "hours_est": 4.2
+ },
+ "rail": {
+  "layers_mm": [
+   18.0,
+   9.0
+  ],
+  "width_mm": 56.0,
+  "size_mm": [
+   1528,
+   802
+  ],
+  "fits_2440x1220_sheet": true,
+  "area_m2": 0.297,
+  "mass_kg_est": 4.81,
+  "ceiling_fixings": 25,
+  "pocket": {
+   "size_mm": [
+    400.0,
+    34.0,
+    18.0
+   ],
+   "s_mm": [
+    2700,
+    3100
+   ],
+   "from_visual_centre_mm": [
+    172,
+    -120
+   ],
+   "rule": "the ceiling cable must come down inside the pocket"
+  },
+  "feed": {
+   "end": "end",
+   "groove_mm": 2115
+  }
+ }
+}
